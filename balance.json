@@ -1,0 +1,107 @@
+{
+ "version": "S",
+ "seconds": [
+  210,
+  270,
+  330,
+  390,
+  450
+ ],
+ "guests": [
+  7,
+  10,
+  13,
+  17,
+  21
+ ],
+ "guestRange": [
+  [5, 9],
+  [8, 12],
+  [11, 15],
+  [14, 20],
+  [18, 24]
+ ],
+ "party": [
+  3,
+  3,
+  4,
+  4,
+  5
+ ],
+ "cookSeconds": [
+  20,
+  19,
+  18,
+  17,
+  16
+ ],
+ "patience": [
+  95,
+  100,
+  110,
+  120,
+  125
+ ],
+ "bells": [
+  4,
+  6,
+  8,
+  11,
+  14
+ ],
+ "thresholds": [
+  0,
+  35,
+  95,
+  180,
+  290
+ ],
+ "slots": [4,6,8,10,14],
+ "minMenu": [3,5,7,9,12],
+ "recipeGoals": [7,10,15,20,30],
+ "typeGoals": [4,8,15,25,40],
+ "variety": [3,5,7,10,14],
+ "varietyPrize": [5,10,15,20,30],
+ "servedTypeGoals": [0,6,10,16,25],
+ "reliefTraffic": 0.6,
+ "freshShifts": [2,2,3,3,4],
+ "restShifts": [2,2,2,1,1],
+ "repeatWeight": [75,40],
+ "repeatPrice": [95,85],
+ "debt": [
+  250,
+  300,
+  350,
+  400,
+  450,
+  500
+ ],
+ "vndPerFish": 2200,
+ "markup": 2,
+ "starBonus": [0,3,12,25,36],
+ "labor": 5,
+ "startFish": 150,
+ "seatPrices": [
+  200,
+  620,
+  620
+ ],
+ "draw": 130,
+ "draw10": 1170,
+ "drawBell": 2,
+ "drawBell10": 18,
+ "express": 1.7,
+ "partyChance": 0.7,
+ "partyBonus": 20,
+ "reserve": 70,
+ "collect": 0.35,
+ "eating": 24,
+ "pickupPrices": [200, 620, 620],
+ "fridgePrices": [
+  0,
+  390,
+  850,
+  1650,
+  3200
+ ]
+}

@@ -1,0 +1,17 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fff9ee">
+<script>
+if(location.protocol==='https:'||location.protocol==='http:'){
+ const manifest=document.createElement('link')
+ manifest.rel='manifest'
+ manifest.href='./manifest.json'
+ document.head.append(manifest)
+}
+</script>
+<title>Bếp Mèo Dịu Dàng</title><link rel="stylesheet" href="/game.css"></head>
+<body><aside id="rail"></aside>
+<section id="device"><div id="shiftHud" hidden><button onclick="shiftPanel()"></button><button onclick="showQuick()">☎ Bảnh</button><button onclick="ringBell()"></button></div><main id="view"></main><nav id="bottom"></nav>
+<div id="shade" hidden><section id="sheet"></section></div><div id="introLayer" class="introLayer" hidden></div><output id="toast" hidden></output></section>
+<section id="reference"></section>
+<script src="/assets/lottie.min.js"></script><script type="module" src="./main.ts"></script></body></html>

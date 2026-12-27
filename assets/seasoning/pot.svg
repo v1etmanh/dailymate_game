@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 214">
+<defs>
+  <radialGradient id="brothGrad" cx="50%" cy="45%" r="55%">
+    <stop offset="0%" stop-color="#ffe9ac"/>
+    <stop offset="70%" stop-color="#f2bf68"/>
+    <stop offset="100%" stop-color="#d48a37"/>
+  </radialGradient>
+  <linearGradient id="potBodyGrad" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#c4502b"/>
+    <stop offset="28%" stop-color="#eb7d4a"/>
+    <stop offset="68%" stop-color="#dc6738"/>
+    <stop offset="100%" stop-color="#a83d1f"/>
+  </linearGradient>
+  <clipPath id="potBrothClip">
+    <ellipse cx="160" cy="96" rx="92" ry="29"/>
+  </clipPath>
+  <radialGradient id="burnerLight">
+    <stop stop-color="#d5fbff" stop-opacity=".94"/>
+    <stop offset=".52" stop-color="#42ccff" stop-opacity=".68"/>
+    <stop offset="1" stop-color="#3973ff" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="gasBlue" x2="0" y2="1">
+    <stop stop-color="#ffdf93"/>
+    <stop offset=".19" stop-color="#72efff"/>
+    <stop offset=".65" stop-color="#289dff"/>
+    <stop offset="1" stop-color="#2855c5"/>
+  </linearGradient>
+  <g id="gasJet">
+    <path d="M0 0C-15 0-9-18-14-24Q-9-23-7-18Q-8-28-1-39C-3-24 14-19 8-6Q6 0 0 0Z" fill="url(#gasBlue)"/>
+    <path d="M0-2Q-9-4-4-14L-3-23Q8-12 4-5Z" fill="#84f4ff"/>
+    <path d="M0-2Q-5-3-1-14Q5-5 0-2" fill="#f1ffff"/>
+  </g>
+</defs>
+
+<!-- The gas ring is fixed to the stove. Only the individual jets flicker. -->
+<g class="potFlames" aria-hidden="true">
+  <ellipse cx="160" cy="194" rx="74" ry="13" fill="#30232a" opacity=".68"/>
+  <ellipse class="gasRing" cx="160" cy="195" rx="48" ry="8" fill="#30354e" stroke="#1a253e" stroke-width="3"/>
+  <ellipse class="burnerGlow" cx="160" cy="180" rx="86" ry="36" fill="url(#burnerLight)"/>
+  <ellipse cx="160" cy="193" rx="45" ry="6" fill="#63caff" stroke="#b2f4ff" stroke-width="2"/>
+  <g transform="translate(114 192) rotate(-21)"><use class="flame" href="#gasJet"/></g>
+  <g transform="translate(130 196) rotate(-12)"><use class="flame f2" href="#gasJet"/></g>
+  <g transform="translate(145 198) rotate(-6)"><use class="flame f3" href="#gasJet"/></g>
+  <g transform="translate(160 199)"><use class="flame f4" href="#gasJet"/></g>
+  <g transform="translate(175 198) scale(-1 1) rotate(-6)"><use class="flame f2" href="#gasJet"/></g>
+  <g transform="translate(190 196) scale(-1 1) rotate(-12)"><use class="flame f3" href="#gasJet"/></g>
+  <g transform="translate(206 192) scale(-1 1) rotate(-21)"><use class="flame f4" href="#gasJet"/></g>
+  <g stroke="#372824" stroke-width="2.3" stroke-linejoin="round">
+    <path d="M85 196L88 162L107 153L111 159L98 169L96 194Z" fill="#534741"/>
+    <path d="M235 196L232 162L213 153L209 159L222 169L224 194Z" fill="#534741"/>
+    <path d="M89 190L91 165L103 159M231 190L229 165L217 159" stroke="#ab9380" fill="none" stroke-linecap="round"/>
+  </g>
+</g>
+
+<g class="simmerPot" transform="translate(0 -4)">
+<!-- Cute rounded terracotta pot handles -->
+<path d="M58 98 C34 95 33 122 59 124" fill="none" stroke="#513221" stroke-width="12" stroke-linecap="round"/>
+<path d="M58 98 C34 95 33 122 59 124" fill="none" stroke="#e27140" stroke-width="6" stroke-linecap="round"/>
+<path d="M262 98 C286 95 287 122 261 124" fill="none" stroke="#513221" stroke-width="12" stroke-linecap="round"/>
+<path d="M262 98 C286 95 287 122 261 124" fill="none" stroke="#c3502b" stroke-width="6" stroke-linecap="round"/>
+
+<!-- Warm terracotta clay pot body -->
+<path d="M57 96 L62 137 C66 161 109 167 160 167 C211 167 254 161 258 137 L263 96 Z" fill="url(#potBodyGrad)" stroke="#513221" stroke-width="3.5" stroke-linejoin="round"/>
+<path d="M83 129 Q87 148 114 154" fill="none" stroke="#ffbd8c" stroke-width="5.5" stroke-linecap="round" opacity=".55"/>
+
+<!-- Cream glazed clay pot rim -->
+<ellipse cx="160" cy="96" rx="103" ry="35" fill="#fff4df" stroke="#513221" stroke-width="3.5"/>
+<ellipse cx="160" cy="96" rx="94" ry="30" fill="#8b4222"/>
+
+<!-- Simmering golden broth -->
+<ellipse id="brothFill" cx="160" cy="97" rx="92" ry="28" fill="url(#brothGrad)"/>
+<ellipse id="brothTint" cx="160" cy="97" rx="92" ry="28" fill="#d9532f" opacity="0"/>
+<ellipse cx="160" cy="97" rx="85" ry="23" fill="none" stroke="#fff7d9" stroke-width="2" opacity=".48"/>
+
+<!-- Sliced ingredients floating & bobbing inside broth -->
+<g id="potItems" clip-path="url(#potBrothClip)"></g>
+
+<!-- Splash rings when ingredients drop in -->
+<g class="splashRings" fill="none" stroke="#fff8e1" stroke-width="2.5">
+  <ellipse class="splash s1" cx="160" cy="98" rx="22" ry="7"/>
+  <ellipse class="splash s2" cx="160" cy="98" rx="36" ry="11"/>
+</g>
+
+<!-- Boiling bubbles -->
+<g class="bubbles">
+  <circle class="bub b1" cx="114" cy="96" r="7" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b2" cx="148" cy="90" r="9" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b3" cx="184" cy="102" r="8" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b4" cx="208" cy="94" r="6.5" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b5" cx="132" cy="107" r="6" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b6" cx="166" cy="108" r="7.5" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+  <circle class="bub b7" cx="194" cy="88" r="5.5" fill="#fff7dd" stroke="#c88334" stroke-width="2"/>
+</g>
+
+<!-- Front rim outline over broth -->
+<path d="M58 98 A102 35 0 0 0 262 98" fill="none" stroke="#513221" stroke-width="3.5"/>
+
+<!-- Rising aromatic steam -->
+<g class="steam" fill="none" stroke="#fffaf0" stroke-width="4.5" stroke-linecap="round">
+  <path class="st st1" d="M116 68 Q106 50 118 36 Q128 22 116 8"/>
+  <path class="st st2" d="M160 62 Q172 44 158 28 Q146 14 160 2"/>
+  <path class="st st3" d="M204 70 Q194 52 206 38 Q216 24 204 12"/>
+</g>
+
+<!-- Falling spice crystals / droplets -->
+<g id="particles"></g>
+</g>
+</svg>
